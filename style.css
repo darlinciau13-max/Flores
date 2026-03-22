@@ -1,0 +1,29 @@
+body {
+    background-color: #ff007f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    width: 300px;
+    height: 400px;
+}
+
+.Flores_Amarillas {
+    position: absolute;
+    bottom: 40px;
+    width: 90%;
+    font-size: 1.2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #333;
+    font-weight: bold;
+}
